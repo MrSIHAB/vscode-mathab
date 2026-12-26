@@ -4,7 +4,7 @@
   "license": "SEE LICENSE IN LICENSE.txt",
   "author": {
     "name": "SIHAB",
-    "url": "https://mrsihab.github.io/portfolio",
+    "url": "https://mrsihab.github.io",
     "email": "mrsihab@hotmail.com"
   },
   "repository": {
@@ -14,10 +14,10 @@
   "displayName": "Mathab Theme",
   "icon": "images/icon.png",
   "galleryBanner": {
-    "color": "#111122",
+    "color": "#f0f0f0",
     "theme": "dark"
   },
-  "description": "A lite weight neon theme extension for vs code. I specially desinged it for me as I use a low quality laptop and my favorite color combinations. You can use it.",
+  "description": "A lite weight contrast theme for vs-code. I specially designed it for me as I use a low quality laptop and my favorite color combinations. You can use it.",
   "version": "0.2.0",
   "pricing": "Free",
   "engines": {
@@ -34,7 +34,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Mathab Theme",
+        "label": "Mathab Dark Contrast",
         "uiTheme": "vs-dark",
         "path": "themes/mathab-color-theme.json"
       }
