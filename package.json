@@ -18,7 +18,7 @@
     "theme": "dark"
   },
   "description": "A lite weight contrast theme for vs-code. I specially designed it for me as I use a low quality laptop and my favorite color combinations. You can use it.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "pricing": "Free",
   "engines": {
     "vscode": "^1.91.0"
